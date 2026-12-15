@@ -1,0 +1,480 @@
+senetence_lst:['My', 'name', 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], 'name', 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's'], 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's'], ['o', 'l', 'd']]
+___________Conversion done______________
+word:['M', 'y'] xkczkcnkzncxzkn
+oldletter: M
+wordb4: ['M', 'y']
+wordb4: ['M', 'y']
+letter: M
+word2:['Y', 'm']
+oldletter: y
+wordb4: ['Y', 'm']
+wordb4: ['M', 'y']
+wordvowel: ['Y', 'm']
+wordvowel2: ['Y', 'm', 'ay']
+word:['n', 'a', 'm', 'e'] xkczkcnkzncxzkn
+oldletter: n
+wordb4: ['n', 'a', 'm', 'e']
+wordb4: ['n', 'a', 'm', 'e']
+letter: n
+oldletter: a
+wordb4: ['a', 'm', 'e', 'n']
+wordb4: ['n', 'a', 'm', 'e']
+wordvowel: ['a', 'm', 'e', 'n']
+wordvowel2: ['a', 'm', 'e', 'n', 'ay']
+word:['i', 's'] xkczkcnkzncxzkn
+oldletter: i
+wordb4: ['i', 's']
+wordb4: ['i', 's']
+word2:['i', 's']
+oldletter: s
+wordb4: ['i', 's']
+wordb4: ['i', 's']
+letter: s
+word:['A', 'L'] xkczkcnkzncxzkn
+oldletter: A
+wordb4: ['A', 'L']
+wordb4: ['A', 'L']
+word2:['a', 'L']
+oldletter: L
+wordb4: ['a', 'L']
+wordb4: ['A', 'L']
+letter: L
+word:['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'] xkczkcnkzncxzkn
+oldletter: S
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+letter: S
+oldletter: W
+wordb4: ['W', 'E', 'I', 'G', 'A', 'R', 'T', 's']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+letter: W
+oldletter: E
+wordb4: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+wordvowel: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w']
+wordvowel2: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay']
+word:['a', 'n', 'd'] xkczkcnkzncxzkn
+oldletter: a
+wordb4: ['a', 'n', 'd']
+wordb4: ['a', 'n', 'd']
+word2:['a', 'n', 'd']
+oldletter: n
+wordb4: ['a', 'n', 'd']
+wordb4: ['a', 'n', 'd']
+letter: n
+oldletter: d
+wordb4: ['n', 'd', 'a']
+wordb4: ['a', 'n', 'd']
+letter: d
+word:['I'] xkczkcnkzncxzkn
+oldletter: I
+wordb4: ['I']
+wordb4: ['I']
+word2:['i']
+word:['a', 'm'] xkczkcnkzncxzkn
+oldletter: a
+wordb4: ['a', 'm']
+wordb4: ['a', 'm']
+word2:['a', 'm']
+oldletter: m
+wordb4: ['a', 'm']
+wordb4: ['a', 'm']
+letter: m
+word:['4', ',', '0', '0', '0'] xkczkcnkzncxzkn
+oldletter: 4
+wordb4: ['4', ',', '0', '0', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 4
+oldletter: ,
+wordb4: [',', '0', '0', '0', '4']
+wordb4: ['4', ',', '0', '0', '0']
+letter: ,
+oldletter: 0
+wordb4: ['0', '0', '0', '4', ',']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+oldletter: 0
+wordb4: ['0', '0', '4', ',', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+oldletter: 0
+wordb4: ['0', '4', ',', '0', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+word:['y', 'e', 'a', 'r', 's'] xkczkcnkzncxzkn
+oldletter: y
+wordb4: ['y', 'e', 'a', 'r', 's']
+wordb4: ['y', 'e', 'a', 'r', 's']
+word2:['y', 'e', 'a', 'r', 's']
+oldletter: e
+wordb4: ['y', 'e', 'a', 'r', 's']
+wordb4: ['y', 'e', 'a', 'r', 's']
+wordvowel: ['y', 'e', 'a', 'r', 's']
+wordvowel2: ['y', 'e', 'a', 'r', 's', 'ay']
+word:['o', 'l', 'd'] xkczkcnkzncxzkn
+oldletter: o
+wordb4: ['o', 'l', 'd']
+wordb4: ['o', 'l', 'd']
+word2:['o', 'l', 'd']
+oldletter: l
+wordb4: ['o', 'l', 'd']
+wordb4: ['o', 'l', 'd']
+letter: l
+oldletter: d
+wordb4: ['l', 'd', 'o']
+wordb4: ['o', 'l', 'd']
+letter: d
+word2join:['Y', 'm', 'ay']
+word JOIN:Ymay
+['Ymay', ['a', 'm', 'e', 'n', 'ay'], ['s', 'i'], ['L', 'a'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'a', 'n'], ['i'], ['m', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['a', 'm', 'e', 'n', 'ay']
+word JOIN:amenay
+['Ymay', 'amenay', ['s', 'i'], ['L', 'a'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'a', 'n'], ['i'], ['m', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['s', 'i']
+word JOIN:si
+['Ymay', 'amenay', 'si', ['L', 'a'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'a', 'n'], ['i'], ['m', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['L', 'a']
+word JOIN:La
+['Ymay', 'amenay', 'si', 'La', ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'a', 'n'], ['i'], ['m', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay']
+word JOIN:EIGARTsway
+['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', ['d', 'a', 'n'], ['i'], ['m', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['d', 'a', 'n']
+word JOIN:dan
+['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', 'dan', ['i'], ['m', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['i']
+word JOIN:i
+['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', 'dan', 'i', ['m', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['m', 'a']
+word JOIN:ma
+['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', 'dan', 'i', 'ma', ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['4', ',', '0', '0', '0']
+word JOIN:4,000
+['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', 'dan', 'i', 'ma', '4,000', ['y', 'e', 'a', 'r', 's', 'ay'], ['d', 'o', 'l']]
+word2join:['y', 'e', 'a', 'r', 's', 'ay']
+word JOIN:yearsay
+['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', 'dan', 'i', 'ma', '4,000', 'yearsay', ['d', 'o', 'l']]
+word2join:['d', 'o', 'l']
+word JOIN:dol
+['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', 'dan', 'i', 'ma', '4,000', 'yearsay', 'dol']
+joined sentence: ['Ymay', 'amenay', 'si', 'La', 'EIGARTsway', 'dan', 'i', 'ma', '4,000', 'yearsay', 'dol']
+senetence_lst:['My', 'name', 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], 'name', 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's'], 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's'], ['o', 'l', 'd']]
+___________Conversion done______________
+word:['M', 'y'] xkczkcnkzncxzkn
+oldletter: M
+wordb4: ['M', 'y']
+wordb4: ['M', 'y']
+letter: M
+word2:['Y', 'm']
+oldletter: y
+wordb4: ['Y', 'm']
+wordb4: ['M', 'y']
+wordvowel: ['Y', 'm']
+wordvowel2: ['Y', 'm', 'ay']
+word:['n', 'a', 'm', 'e'] xkczkcnkzncxzkn
+oldletter: n
+wordb4: ['n', 'a', 'm', 'e']
+wordb4: ['n', 'a', 'm', 'e']
+letter: n
+oldletter: a
+wordb4: ['a', 'm', 'e', 'n']
+wordb4: ['n', 'a', 'm', 'e']
+wordvowel: ['a', 'm', 'e', 'n']
+wordvowel2: ['a', 'm', 'e', 'n', 'ay']
+word:['i', 's'] xkczkcnkzncxzkn
+oldletter: i
+wordb4: ['i', 's']
+wordb4: ['i', 's']
+word2:['i', 's']
+oldletter: s
+wordb4: ['i', 's', 'yay']
+wordb4: ['i', 's']
+letter: s
+word:['A', 'L'] xkczkcnkzncxzkn
+oldletter: A
+wordb4: ['A', 'L']
+wordb4: ['A', 'L']
+word2:['a', 'L']
+oldletter: L
+wordb4: ['a', 'L', 'yay']
+wordb4: ['A', 'L']
+letter: L
+word:['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'] xkczkcnkzncxzkn
+oldletter: S
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+letter: S
+oldletter: W
+wordb4: ['W', 'E', 'I', 'G', 'A', 'R', 'T', 's']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+letter: W
+oldletter: E
+wordb4: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+wordvowel: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w']
+wordvowel2: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay']
+word:['a', 'n', 'd'] xkczkcnkzncxzkn
+oldletter: a
+wordb4: ['a', 'n', 'd']
+wordb4: ['a', 'n', 'd']
+word2:['a', 'n', 'd']
+oldletter: n
+wordb4: ['a', 'n', 'd', 'yay']
+wordb4: ['a', 'n', 'd']
+letter: n
+oldletter: d
+wordb4: ['n', 'd', 'yay', 'a']
+wordb4: ['a', 'n', 'd']
+letter: d
+word:['I'] xkczkcnkzncxzkn
+oldletter: I
+wordb4: ['I']
+wordb4: ['I']
+word2:['i']
+word:['a', 'm'] xkczkcnkzncxzkn
+oldletter: a
+wordb4: ['a', 'm']
+wordb4: ['a', 'm']
+word2:['a', 'm']
+oldletter: m
+wordb4: ['a', 'm', 'yay']
+wordb4: ['a', 'm']
+letter: m
+word:['4', ',', '0', '0', '0'] xkczkcnkzncxzkn
+oldletter: 4
+wordb4: ['4', ',', '0', '0', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 4
+oldletter: ,
+wordb4: [',', '0', '0', '0', '4']
+wordb4: ['4', ',', '0', '0', '0']
+letter: ,
+oldletter: 0
+wordb4: ['0', '0', '0', '4', ',']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+oldletter: 0
+wordb4: ['0', '0', '4', ',', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+oldletter: 0
+wordb4: ['0', '4', ',', '0', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+word:['y', 'e', 'a', 'r', 's'] xkczkcnkzncxzkn
+oldletter: y
+wordb4: ['y', 'e', 'a', 'r', 's']
+wordb4: ['y', 'e', 'a', 'r', 's']
+word2:['y', 'e', 'a', 'r', 's']
+oldletter: e
+wordb4: ['y', 'e', 'a', 'r', 's', 'yay']
+wordb4: ['y', 'e', 'a', 'r', 's']
+wordvowel: ['y', 'e', 'a', 'r', 's', 'yay']
+wordvowel2: ['y', 'e', 'a', 'r', 's', 'yay', 'ay']
+word:['o', 'l', 'd'] xkczkcnkzncxzkn
+oldletter: o
+wordb4: ['o', 'l', 'd']
+wordb4: ['o', 'l', 'd']
+word2:['o', 'l', 'd']
+oldletter: l
+wordb4: ['o', 'l', 'd', 'yay']
+wordb4: ['o', 'l', 'd']
+letter: l
+oldletter: d
+wordb4: ['l', 'd', 'yay', 'o']
+wordb4: ['o', 'l', 'd']
+letter: d
+word2join:['Y', 'm', 'ay']
+word JOIN:Ymay
+['Ymay', ['a', 'm', 'e', 'n', 'ay'], ['s', 'yay', 'i'], ['L', 'yay', 'a'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'yay', 'a', 'n'], ['i', 'yay'], ['m', 'yay', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['a', 'm', 'e', 'n', 'ay']
+word JOIN:amenay
+['Ymay', 'amenay', ['s', 'yay', 'i'], ['L', 'yay', 'a'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'yay', 'a', 'n'], ['i', 'yay'], ['m', 'yay', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['s', 'yay', 'i']
+word JOIN:syayi
+['Ymay', 'amenay', 'syayi', ['L', 'yay', 'a'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'yay', 'a', 'n'], ['i', 'yay'], ['m', 'yay', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['L', 'yay', 'a']
+word JOIN:Lyaya
+['Ymay', 'amenay', 'syayi', 'Lyaya', ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['d', 'yay', 'a', 'n'], ['i', 'yay'], ['m', 'yay', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay']
+word JOIN:EIGARTsway
+['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', ['d', 'yay', 'a', 'n'], ['i', 'yay'], ['m', 'yay', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['d', 'yay', 'a', 'n']
+word JOIN:dyayan
+['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', 'dyayan', ['i', 'yay'], ['m', 'yay', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['i', 'yay']
+word JOIN:iyay
+['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', 'dyayan', 'iyay', ['m', 'yay', 'a'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['m', 'yay', 'a']
+word JOIN:myaya
+['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', 'dyayan', 'iyay', 'myaya', ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['4', ',', '0', '0', '0']
+word JOIN:4,000
+['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', 'dyayan', 'iyay', 'myaya', '4,000', ['y', 'e', 'a', 'r', 's', 'yay', 'ay'], ['d', 'yay', 'o', 'l']]
+word2join:['y', 'e', 'a', 'r', 's', 'yay', 'ay']
+word JOIN:yearsyayay
+['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', 'dyayan', 'iyay', 'myaya', '4,000', 'yearsyayay', ['d', 'yay', 'o', 'l']]
+word2join:['d', 'yay', 'o', 'l']
+word JOIN:dyayol
+['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', 'dyayan', 'iyay', 'myaya', '4,000', 'yearsyayay', 'dyayol']
+joined sentence: ['Ymay', 'amenay', 'syayi', 'Lyaya', 'EIGARTsway', 'dyayan', 'iyay', 'myaya', '4,000', 'yearsyayay', 'dyayol']
+senetence_lst:['My', 'name', 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], 'name', 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], 'is', 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], 'AL', 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], 'SWEIGART', 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], 'and', 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], 'I', 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], 'am', '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], '4,000', 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], 'years', 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's'], 'old']
+senetence_lst 2:[['M', 'y'], ['n', 'a', 'm', 'e'], ['i', 's'], ['A', 'L'], ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'], ['a', 'n', 'd'], ['I'], ['a', 'm'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's'], ['o', 'l', 'd']]
+___________Conversion done______________
+word:['M', 'y'] xkczkcnkzncxzkn
+oldletter: M
+wordb4: ['M', 'y']
+wordb4: ['M', 'y']
+letter: M
+word2:['Y', 'm']
+oldletter: y
+wordb4: ['Y', 'm']
+wordb4: ['M', 'y']
+wordvowel: ['Y', 'm']
+wordvowel2: ['Y', 'm', 'ay']
+word:['n', 'a', 'm', 'e'] xkczkcnkzncxzkn
+oldletter: n
+wordb4: ['n', 'a', 'm', 'e']
+wordb4: ['n', 'a', 'm', 'e']
+letter: n
+oldletter: a
+wordb4: ['a', 'm', 'e', 'n']
+wordb4: ['n', 'a', 'm', 'e']
+wordvowel: ['a', 'm', 'e', 'n']
+wordvowel2: ['a', 'm', 'e', 'n', 'ay']
+word:['i', 's'] xkczkcnkzncxzkn
+oldletter: i
+wordb4: ['i', 's']
+wordb4: ['i', 's']
+word2:['i', 's']
+word:['A', 'L'] xkczkcnkzncxzkn
+oldletter: A
+wordb4: ['A', 'L']
+wordb4: ['A', 'L']
+word2:['a', 'L']
+word:['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T'] xkczkcnkzncxzkn
+oldletter: S
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+letter: S
+oldletter: W
+wordb4: ['W', 'E', 'I', 'G', 'A', 'R', 'T', 's']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+letter: W
+oldletter: E
+wordb4: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w']
+wordb4: ['S', 'W', 'E', 'I', 'G', 'A', 'R', 'T']
+wordvowel: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w']
+wordvowel2: ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay']
+word:['a', 'n', 'd'] xkczkcnkzncxzkn
+oldletter: a
+wordb4: ['a', 'n', 'd']
+wordb4: ['a', 'n', 'd']
+word2:['a', 'n', 'd']
+word:['I'] xkczkcnkzncxzkn
+oldletter: I
+wordb4: ['I']
+wordb4: ['I']
+word2:['i']
+word:['a', 'm'] xkczkcnkzncxzkn
+oldletter: a
+wordb4: ['a', 'm']
+wordb4: ['a', 'm']
+word2:['a', 'm']
+word:['4', ',', '0', '0', '0'] xkczkcnkzncxzkn
+oldletter: 4
+wordb4: ['4', ',', '0', '0', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 4
+oldletter: ,
+wordb4: [',', '0', '0', '0', '4']
+wordb4: ['4', ',', '0', '0', '0']
+letter: ,
+oldletter: 0
+wordb4: ['0', '0', '0', '4', ',']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+oldletter: 0
+wordb4: ['0', '0', '4', ',', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+oldletter: 0
+wordb4: ['0', '4', ',', '0', '0']
+wordb4: ['4', ',', '0', '0', '0']
+letter: 0
+word:['y', 'e', 'a', 'r', 's'] xkczkcnkzncxzkn
+oldletter: y
+wordb4: ['y', 'e', 'a', 'r', 's']
+wordb4: ['y', 'e', 'a', 'r', 's']
+word2:['y', 'e', 'a', 'r', 's']
+word:['o', 'l', 'd'] xkczkcnkzncxzkn
+oldletter: o
+wordb4: ['o', 'l', 'd']
+wordb4: ['o', 'l', 'd']
+word2:['o', 'l', 'd']
+word2join:['Y', 'm', 'ay']
+word JOIN:Ymay
+['Ymay', ['a', 'm', 'e', 'n', 'ay'], ['i', 's', 'yay'], ['a', 'L', 'yay'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['a', 'n', 'd', 'yay'], ['i', 'yay'], ['a', 'm', 'yay'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['a', 'm', 'e', 'n', 'ay']
+word JOIN:amenay
+['Ymay', 'amenay', ['i', 's', 'yay'], ['a', 'L', 'yay'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['a', 'n', 'd', 'yay'], ['i', 'yay'], ['a', 'm', 'yay'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['i', 's', 'yay']
+word JOIN:isyay
+['Ymay', 'amenay', 'isyay', ['a', 'L', 'yay'], ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['a', 'n', 'd', 'yay'], ['i', 'yay'], ['a', 'm', 'yay'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['a', 'L', 'yay']
+word JOIN:aLyay
+['Ymay', 'amenay', 'isyay', 'aLyay', ['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay'], ['a', 'n', 'd', 'yay'], ['i', 'yay'], ['a', 'm', 'yay'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['E', 'I', 'G', 'A', 'R', 'T', 's', 'w', 'ay']
+word JOIN:EIGARTsway
+['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', ['a', 'n', 'd', 'yay'], ['i', 'yay'], ['a', 'm', 'yay'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['a', 'n', 'd', 'yay']
+word JOIN:andyay
+['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', 'andyay', ['i', 'yay'], ['a', 'm', 'yay'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['i', 'yay']
+word JOIN:iyay
+['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', 'andyay', 'iyay', ['a', 'm', 'yay'], ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['a', 'm', 'yay']
+word JOIN:amyay
+['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', 'andyay', 'iyay', 'amyay', ['4', ',', '0', '0', '0'], ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['4', ',', '0', '0', '0']
+word JOIN:4,000
+['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', 'andyay', 'iyay', 'amyay', '4,000', ['y', 'e', 'a', 'r', 's', 'yay'], ['o', 'l', 'd', 'yay']]
+word2join:['y', 'e', 'a', 'r', 's', 'yay']
+word JOIN:yearsyay
+['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', 'andyay', 'iyay', 'amyay', '4,000', 'yearsyay', ['o', 'l', 'd', 'yay']]
+word2join:['o', 'l', 'd', 'yay']
+word JOIN:oldyay
+['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', 'andyay', 'iyay', 'amyay', '4,000', 'yearsyay', 'oldyay']
+joined sentence: ['Ymay', 'amenay', 'isyay', 'aLyay', 'EIGARTsway', 'andyay', 'iyay', 'amyay', '4,000', 'yearsyay', 'oldyay']

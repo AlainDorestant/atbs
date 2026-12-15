@@ -1,0 +1,412 @@
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 1
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 2
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 3
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 4
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 5
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 6
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 7
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 8
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 9
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 10
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 11
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 12
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 13
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 14
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 15
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 16
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i in is: 3
+11
+columns: [0, 0, 0, 11, 0, 0, 0, 0, 0, 0]
+10
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 17
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+9
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 18
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+8
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 19
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+7
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 20
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+6
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 21
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+5
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 22
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+4
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 23
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 24
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+2
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 25
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+1
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 26
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+0
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 27
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 28
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 29
+i out is: 0
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 30
+i out is: 0
+i in is: 0
+14
+columns: [14, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+13
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 31
+i out is: 0
+12
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 32
+i out is: 0
+11
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+row: 33
+i out is: 0
+10
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+i in is: 9
+11
+columns: [10, 0, 0, 0, 0, 0, 0, 0, 0, 11]
+10
+row: 34
+i out is: 0
+9
+i out is: 1
+i out is: 2
+i out is: 3
+i out is: 4
+i out is: 5
+i out is: 6
+i out is: 7
+i out is: 8
+i out is: 9
+9
+row: 35

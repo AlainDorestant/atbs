@@ -1,0 +1,8 @@
+print('hello, what is your name?')
+name = input("name: ")
+print ("hello " + name +  " nice to meet u")
+print ("the length of your name is: ")
+print (len(name))
+print("what is your age? ")
+my_age = input(">")
+print('you will be ' + str(int(my_age) +1) + ' in one year')

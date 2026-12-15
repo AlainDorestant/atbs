@@ -1,0 +1,5 @@
+print("enter the width for the rectangle: ")
+width = int(input(""))
+print("enter the length for the rectangle: ")
+length = int(input(""))
+print( "the area of the rectangle is " +  str (width * length))
