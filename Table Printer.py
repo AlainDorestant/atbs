@@ -54,9 +54,9 @@ def main():
 
     data3 = [['night','kite','dice','mice'],['ball','doll','shower','fall'],['kite','dice','mice','minecraft']]
     data4 = [['dogs', '', 'moose', 'goose']]
-    # printTable(tableData)
-    # printTable(data2)
-    # printTable(data3)
+    printTable(tableData)
+    printTable(data2)
+    printTable(data3)
     printTable(data4)
     
 main()
