@@ -23,6 +23,8 @@ def longest_str(lst):
 
 
 def printTable(data):
+    if not data:
+        return
     column = 0
     colWidths = []
     for row in data:
@@ -51,7 +53,11 @@ def main():
             ['night','kite','dice','mice','minecraft']]
 
     data3 = [['night','kite','dice','mice'],['ball','doll','shower','fall'],['kite','dice','mice','minecraft']]
-    printTable(data2)
+    data4 = [['dogs', '', 'moose', 'goose']]
+    # printTable(tableData)
+    # printTable(data2)
+    # printTable(data3)
+    printTable(data4)
     
 main()
  
